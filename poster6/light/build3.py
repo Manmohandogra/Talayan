@@ -31,10 +31,10 @@ def png_size(p):
 BASE = 428          # every player at one height
 LEAD = 470          # except Shayan, a little larger
 ROW = [
-    dict(f="n_kevin.png",    n="Kevin",    i="Piano", cx=172, fh=410),
-    dict(f="n_shayan.png",   n="Shayan",   i="Vocal", cx=432, fh=LEAD),
-    dict(f="n_manmohan.png", n="Manmohan", i="Tabla", cx=714, fh=BASE),
-    dict(f="n_etienne.png",  n="Etienne",  i="Sitar", cx=948, fh=BASE),
+    dict(f="n_kevin.png",    n="Kevin",    i="Piano", cx=170, fh=404),
+    dict(f="n_shayan.png",   n="Shayan",   i="Vocal", cx=438, fh=LEAD),
+    dict(f="n_manmohan.png", n="Manmohan", i="Tabla", cx=714, fh=408),
+    dict(f="n_etienne.png",  n="Etienne",  i="Sitar", cx=958, fh=BASE),
 ]
 for a in ROW:
     iw, ih = png_size(a["f"])
